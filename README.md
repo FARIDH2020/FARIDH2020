@@ -1,16 +1,32 @@
-## Hi there 👋
+### Contribution Activity
 
-<!--
-**FARIDH2020/FARIDH2020** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=FARIDH2020&bg_color=ffffff&color=24292e&line=24292e&point=24292e&area=true&hide_border=true)](https://github.com/FARIDH2020)
 
-Here are some ideas to get you started:
+### Statistics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td>
+      <a href="https://github.com/FARIDH2020">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=FARIDH2020&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/FARIDH2020">
+        <img src="https://github-stats-extended.vercel.app/api?username=FARIDH2020&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+### Contribution Streak
+
+[![Streak Stats](https://streak-stats.demolab.com/?user=FARIDH2020&theme=default&hide_border=true)](https://github.com/FARIDH2020)
+
+---
+
+## Contact
+
+- **GitHub:** [FARIDH2020](https://github.com/FARIDH2020)
+- **LinkedIn:** [Muhammad Alif Miftah Faridh](www.linkedin.com/in/muhammadalif171310)
+- **Email:** [muhammadalifmiftah@gmail.com](mailto:muhammadalifmiftah@gmail.com)

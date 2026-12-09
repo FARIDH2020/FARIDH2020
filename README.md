@@ -28,5 +28,5 @@
 ## Contact
 
 - **GitHub:** [FARIDH2020](https://github.com/FARIDH2020)
-- **LinkedIn:** [Muhammad Alif Miftah Faridh](www.linkedin.com/in/muhammadalif171310)
+- **LinkedIn:** [Muhammad Alif Miftah Faridh](https://www.linkedin.com/in/muhammadalif171310/)
 - **Email:** [muhammadalifmiftah@gmail.com](mailto:muhammadalifmiftah@gmail.com)
